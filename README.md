@@ -88,8 +88,10 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.doctolib.fr)
+- [Documentation](https://developers.doctolib.fr/)
 - [Sign up](https://pro.doctolib.fr)
 - [Security](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)
+- [Privacy policy](https://www.doctolib.fr/privacy-settings)
 - [GitHub](https://github.com/doctolib)
 - [Status](https://status.doctolib.com/)
 
